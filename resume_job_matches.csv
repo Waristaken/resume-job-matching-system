@@ -1,0 +1,6 @@
+Resume,Rank,Job_Role,Similarity_Score,Job_Skills
+sample_resume.pdf,1,FP&A Senior Financial Analyst,0.3553,"SAP, ERP system, Financial reporting, Financial planning, Financial Analyst, Advanced Excel, Data mi..."
+sample_resume.pdf,2,DXC is Hiring For Microsoft Finance Business Analyst,0.3207,"fixed assets, accounts receivable, accounting, general ledger, budgeting, IT Skills, Testing, accoun..."
+sample_resume.pdf,3,Senior Financial Systems Analyst,0.3134,"ERP, Excel, Financial reporting, RDBMS, Accounting, Financial planning, Senior Manager Finance, data..."
+sample_resume.pdf,4,MIS Analyst,0.3068,"MIS reporting, Data validation, Data Processing Executive, SAS, Financial reporting, Analytical, Fin..."
+sample_resume.pdf,5,DXC is Hiring For Microsoft Finance Business Analyst,0.3051,"fixed assets, accounts receivable, accounting, general ledger, budgeting, accounts payable, General ..."
